@@ -1,4 +1,4 @@
-# demopy_gb_jj
+# rUStpY
 
 A minimal Rust-based Python extension using PyO3 bindings with automated CI/CD
 pipeline.
